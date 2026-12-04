@@ -5,11 +5,11 @@ import express from  'express'
 import renderHome from './home.controller.js';
 
 //Creando un enrutador de express
-const HomeRouter = express.Router();
+const homeRouter = express.Router();
 
 //enrutando Action Methods del controlador Home
 
 // Get "/"
-HomeRouter.get('/', renderHome)
+homeRouter.get('/', renderHome)
 
-export default HomeRouter;
+export default homeRouter;

@@ -4,9 +4,9 @@ import express from 'express';
 import getUsers from './users.controller.js';
 
 //Creando un enrutador de express
-const UsersRouter = express.Router();
+const usersRouter = express.Router();
 
 //Enrutando GET "/users"
-UsersRouter.get("/", getUsers);
+usersRouter.get("/", getUsers);
 
-export default UsersRouter;
+export default usersRouter;
